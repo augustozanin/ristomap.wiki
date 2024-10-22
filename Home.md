@@ -1,1 +1,1 @@
-Welcome to the ristomap wiki!
+Bem-vindo à wiki do Ristomap!
