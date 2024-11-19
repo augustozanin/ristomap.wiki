@@ -1,4 +1,4 @@
-Diagrama de arquitetura: O programa é desenvolvido em Javascript com o Framework React Native, o banco de dados escolhido é o Firebase do Google. Será consumida principalmente a API do Google Maps para que seja utilizada a funcionalidade do mapa no App.
+Diagrama de arquitetura: O programa é desenvolvido em Javascript com o Framework React Native, o banco de dados escolhido é o Supabase. Será consumida principalmente a API do Google Maps para que seja utilizada a funcionalidade do mapa no App.
 
 Tecnologias Utilizadas: 
 
