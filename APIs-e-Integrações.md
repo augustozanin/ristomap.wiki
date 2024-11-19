@@ -1,1 +1,1 @@
-Existe integração com o Supabase um banco de dados em nuvem, assim como a integração com a API do Google Maps. 
+Existe integração com o Supabase (banco de dados em nuvem), assim como a integração com a API do Google Maps. 
